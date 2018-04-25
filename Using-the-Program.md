@@ -1,5 +1,3 @@
-# Using the Program
-
 Open the program by double clicking the downloaded .jar
 
 Files used by the program will be stored within the start folder.
