@@ -3,6 +3,8 @@ Download the latest version of the program from [Releases](https://github.com/Rs
 
 Open the program by double clicking the downloaded .jar
 
+> On some systems the Java working directory is not the same as the launch directory and files might be stored at the user directory - This will be improved on later.
+
 ## Adding Games
 
 ROM Tools supports most file formats for different consoles. If a file format is not supported, please open an issue so that it can be added.
@@ -52,14 +54,14 @@ At the bottom left corner there is a search box. The search box supports searchi
 By clicking 'Filters' you can limit the consoles you want to see. By default all consoles are selected.  
 If you add games the filters are reset.
 
-![3](http://puu.sh/AhEd2/632156f252.png)
+![Filters view](http://puu.sh/AhEd2/632156f252.png)
 
 ## Acting upon selected games
 
 After selecting games you can go to the Tools-view.
 In here you can act upon the files of the games you have selected.
 
-![3](http://puu.sh/AhEf4/e2d3271f82.png)
+![Tools view](http://puu.sh/AhEf4/e2d3271f82.png)
 
 ### Move to a single folder
 
