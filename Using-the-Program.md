@@ -98,3 +98,5 @@ The copied games are not removed from the Games list and the copied files are no
 In the settings view you can change names of the subfolders.
 
 All settings are saved to `settings.conf` next to the jar.
+
+If the setting appears red it is incorrect format, and default value will be used instead.
